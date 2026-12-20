@@ -72,15 +72,17 @@
     },
     "mark-dark-16px": {
       "path": "/logos/svg/stellastory-mark-dark-16px.svg",
-      "width": 64,
-      "height": 64,
-      "usage": "Dark backgrounds (ink #2d2650 and darker); pixel-hinted, use only at this exact size"
+      "width": 16,
+      "height": 16,
+      "usage": "Dark backgrounds (ink #2d2650 and darker); pixel-hinted, render only at exactly 16x16 px",
+      "viewBox": "0 0 64 64"
     },
     "mark-dark-32px": {
       "path": "/logos/svg/stellastory-mark-dark-32px.svg",
-      "width": 64,
-      "height": 64,
-      "usage": "Dark backgrounds (ink #2d2650 and darker); pixel-hinted, use only at this exact size"
+      "width": 32,
+      "height": 32,
+      "usage": "Dark backgrounds (ink #2d2650 and darker); pixel-hinted, render only at exactly 32x32 px",
+      "viewBox": "0 0 64 64"
     },
     "mark-dark": {
       "path": "/logos/svg/stellastory-mark-dark.svg",
@@ -90,15 +92,17 @@
     },
     "mark-light-16px": {
       "path": "/logos/svg/stellastory-mark-light-16px.svg",
-      "width": 64,
-      "height": 64,
-      "usage": "Light backgrounds (white, ink-50, lavender-50); pixel-hinted, use only at this exact size"
+      "width": 16,
+      "height": 16,
+      "usage": "Light backgrounds (white, ink-50, lavender-50); pixel-hinted, render only at exactly 16x16 px",
+      "viewBox": "0 0 64 64"
     },
     "mark-light-32px": {
       "path": "/logos/svg/stellastory-mark-light-32px.svg",
-      "width": 64,
-      "height": 64,
-      "usage": "Light backgrounds (white, ink-50, lavender-50); pixel-hinted, use only at this exact size"
+      "width": 32,
+      "height": 32,
+      "usage": "Light backgrounds (white, ink-50, lavender-50); pixel-hinted, render only at exactly 32x32 px",
+      "viewBox": "0 0 64 64"
     },
     "mark-light": {
       "path": "/logos/svg/stellastory-mark-light.svg",
@@ -275,7 +279,59 @@
   },
   "docs": {
     "design": "/design.md",
-    "note": "design.md is the binding brand guide (copy of BRAND.md in the kit); it references /examples/*.png"
+    "note": "design.md is the binding brand guide (copy of BRAND.md in the kit); it references /examples/*.png",
+    "examples": [
+      {
+        "path": "/examples/clear-space.png",
+        "width": 520,
+        "height": 108
+      },
+      {
+        "path": "/examples/do-dark.png",
+        "width": 420,
+        "height": 87
+      },
+      {
+        "path": "/examples/do-light.png",
+        "width": 420,
+        "height": 87
+      },
+      {
+        "path": "/examples/do-mono.png",
+        "width": 420,
+        "height": 87
+      },
+      {
+        "path": "/examples/dont-busy.png",
+        "width": 420,
+        "height": 87
+      },
+      {
+        "path": "/examples/dont-effects.png",
+        "width": 420,
+        "height": 87
+      },
+      {
+        "path": "/examples/dont-low-contrast.png",
+        "width": 420,
+        "height": 87
+      },
+      {
+        "path": "/examples/dont-recolour.png",
+        "width": 420,
+        "height": 87
+      },
+      {
+        "path": "/examples/dont-rotate.png",
+        "width": 420,
+        "height": 87
+      },
+      {
+        "path": "/examples/dont-stretch.png",
+        "width": 185,
+        "height": 38
+      }
+    ]
   },
   "downloads": {
     "zip": {
