@@ -4,6 +4,21 @@ Noemenswaardige wijzigingen aan deze repo, met impact op consumers (huisstijl-sk
 prototype-pitch footers, Stella, en alles wat `manifest.json` of directe CDN-URLs gebruikt).
 Nieuwste bovenaan.
 
+## 2026-12-20 — Stella Story-merkkit toegevoegd (Factory #1046)
+
+**Wat**
+- Nieuw: `stellastory/` met het 5A-logo (diskette-spookje) uit de bindende kit van ticket #1036:
+  master-SVG's (mark, wordmark, lockups, licht/donker/eenkleurig, pixel-hinted 16/32 px),
+  transparante PNG's, favicons, app-iconen, OG-images, avatars, LinkedIn-banner,
+  e-mailhandtekening, fonts (DM Sans, Fraunces, Baloo 2, OFL), tokens, `design.md`
+  (merkregels) en de volledige kit als zip. Eigen `stellastory/manifest.json`.
+- Root-manifest: `products.stellastory`.
+
+**Consumer-impact**
+Puur additief, niets verwijderd of hernoemd. De oude illustratie
+`images/digital employees/AI agent Stella Story.png` blijft staan (persona-avatar met
+consumers, o.a. prototype-pitch-footers); gebruik hem niet meer als Stella Story-logo.
+
 ## 2026-07-17 — Avatar-consistentie + archivering (PR #8)
 
 **Wat**
