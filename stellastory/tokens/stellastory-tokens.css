@@ -1,0 +1,126 @@
+/* Stella Story design tokens. Generated from brandkit/src/tokens.py (ticket 1036). Do not edit by hand. */
+:root {
+  --ss-lavender-50: #f5f3ff;
+  --ss-lavender-100: #ece8ff;
+  --ss-lavender-200: #ddd6ff;
+  --ss-lavender-300: #bdb2f2;
+  --ss-lavender-400: #9a8ce6;
+  --ss-lavender-500: #7462d4;
+  --ss-lavender-600: #5a4bb8;
+  --ss-lavender-700: #483b9a;
+  --ss-lavender-800: #382e78;
+  --ss-peach-100: #fff0e7;
+  --ss-peach-200: #ffd9c2;
+  --ss-peach-300: #ffb08a;
+  --ss-peach-400: #ff9f7a;
+  --ss-peach-700: #a3461d;
+  --ss-peach-800: #7f3412;
+  --ss-ink-50: #f7f6fb;
+  --ss-ink-100: #eeecf4;
+  --ss-ink-200: #dcd9e8;
+  --ss-ink-300: #b9b4cf;
+  --ss-ink-500: #6a6489;
+  --ss-ink-700: #4a4470;
+  --ss-ink-900: #2d2650;
+  --ss-ink-950: #1c1836;
+  --ss-white: #ffffff;
+  --ss-success-100: #e3f4ea;
+  --ss-success-300: #86d6a6;
+  --ss-success-500: #3b9b63;
+  --ss-success-700: #26704a;
+  --ss-warning-100: #fff1d6;
+  --ss-warning-300: #ffcf7a;
+  --ss-warning-500: #f2a93b;
+  --ss-warning-700: #8a5a00;
+  --ss-error-100: #fde7ea;
+  --ss-error-300: #ff9aa9;
+  --ss-error-500: #e0485f;
+  --ss-error-700: #b0243b;
+  --ss-info-100: #e5eefc;
+  --ss-info-300: #9bbdf4;
+  --ss-info-500: #4a7fd8;
+  --ss-info-700: #2f5fb0;
+  --ss-bg: var(--ss-white);
+  --ss-surface: var(--ss-ink-50);
+  --ss-surface-raised: var(--ss-white);
+  --ss-border: var(--ss-ink-200);
+  --ss-text: var(--ss-ink-900);
+  --ss-text-muted: var(--ss-ink-500);
+  --ss-text-on-brand: var(--ss-white);
+  --ss-brand: var(--ss-lavender-500);
+  --ss-brand-strong: var(--ss-lavender-600);
+  --ss-brand-soft: var(--ss-lavender-100);
+  --ss-accent: var(--ss-peach-300);
+  --ss-accent-soft: var(--ss-peach-100);
+  --ss-accent-text: var(--ss-peach-700);
+  --ss-text-on-accent: var(--ss-ink-900);
+  --ss-link: var(--ss-lavender-600);
+  --ss-focus: var(--ss-lavender-500);
+  --ss-success: var(--ss-success-700);
+  --ss-success-bg: var(--ss-success-100);
+  --ss-warning: var(--ss-warning-700);
+  --ss-warning-bg: var(--ss-warning-100);
+  --ss-error: var(--ss-error-700);
+  --ss-error-bg: var(--ss-error-100);
+  --ss-info: var(--ss-info-700);
+  --ss-info-bg: var(--ss-info-100);
+  --ss-font-display: 'Baloo 2', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --ss-font-body: 'DM Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --ss-font-editorial: 'Fraunces', Georgia, serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    --ss-bg: var(--ss-ink-950);
+    --ss-surface: var(--ss-ink-900);
+    --ss-surface-raised: var(--ss-lavender-800);
+    --ss-border: var(--ss-ink-700);
+    --ss-text: var(--ss-ink-50);
+    --ss-text-muted: var(--ss-ink-300);
+    --ss-text-on-brand: var(--ss-ink-900);
+    --ss-brand: var(--ss-lavender-200);
+    --ss-brand-strong: var(--ss-lavender-300);
+    --ss-brand-soft: var(--ss-lavender-800);
+    --ss-accent: var(--ss-peach-400);
+    --ss-accent-soft: var(--ss-peach-800);
+    --ss-accent-text: var(--ss-peach-300);
+    --ss-text-on-accent: var(--ss-ink-900);
+    --ss-link: var(--ss-lavender-300);
+    --ss-focus: var(--ss-lavender-300);
+    --ss-success: var(--ss-success-300);
+    --ss-success-bg: var(--ss-ink-900);
+    --ss-warning: var(--ss-warning-300);
+    --ss-warning-bg: var(--ss-ink-900);
+    --ss-error: var(--ss-error-300);
+    --ss-error-bg: var(--ss-ink-900);
+    --ss-info: var(--ss-info-300);
+    --ss-info-bg: var(--ss-ink-900);
+  }
+}
+
+:root[data-theme='dark'] {
+  --ss-bg: var(--ss-ink-950);
+  --ss-surface: var(--ss-ink-900);
+  --ss-surface-raised: var(--ss-lavender-800);
+  --ss-border: var(--ss-ink-700);
+  --ss-text: var(--ss-ink-50);
+  --ss-text-muted: var(--ss-ink-300);
+  --ss-text-on-brand: var(--ss-ink-900);
+  --ss-brand: var(--ss-lavender-200);
+  --ss-brand-strong: var(--ss-lavender-300);
+  --ss-brand-soft: var(--ss-lavender-800);
+  --ss-accent: var(--ss-peach-400);
+  --ss-accent-soft: var(--ss-peach-800);
+  --ss-accent-text: var(--ss-peach-300);
+  --ss-text-on-accent: var(--ss-ink-900);
+  --ss-link: var(--ss-lavender-300);
+  --ss-focus: var(--ss-lavender-300);
+  --ss-success: var(--ss-success-300);
+  --ss-success-bg: var(--ss-ink-900);
+  --ss-warning: var(--ss-warning-300);
+  --ss-warning-bg: var(--ss-ink-900);
+  --ss-error: var(--ss-error-300);
+  --ss-error-bg: var(--ss-ink-900);
+  --ss-info: var(--ss-info-300);
+  --ss-info-bg: var(--ss-ink-900);
+}

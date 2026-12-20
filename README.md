@@ -38,6 +38,7 @@ Brand_Assets/
 │   └── partner companies/  # Logo's van partners
 │
 ├── talktocrm/               # TalkToCRM product/sub-brand assets
+├── stellastory/             # Stella Story product/sub-brand assets
 │   ├── manifest.json        # Product-specifieke asset index
 │   ├── design.md            # Fonts, colors, sizes en usage
 │   ├── logos/               # SVG en PNG logo/icon/favicon exports

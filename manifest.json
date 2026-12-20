@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-11-13",
+  "lastUpdated": "2026-12-20",
   "baseUrl": "https://twofeetup.github.io/Brand_Assets",
   "brand": {
     "name": "TwoFeetUp",
@@ -14,6 +14,13 @@
       "basePath": "/talktocrm",
       "manifest": "/talktocrm/manifest.json",
       "usage": "Product/sub-brand assets for TalkToCRM"
+    },
+    "stellastory": {
+      "name": "Stella Story",
+      "website": "https://stellastory.ai",
+      "basePath": "/stellastory",
+      "manifest": "/stellastory/manifest.json",
+      "usage": "Product/sub-brand assets for Stella Story (5A floppy-disk ghost logo)"
     }
   },
   "imageDump": {

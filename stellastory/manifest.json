@@ -1,0 +1,345 @@
+{
+  "version": "1.0",
+  "lastUpdated": "2026-12-20",
+  "baseUrl": "https://twofeetup.github.io/Brand_Assets/stellastory",
+  "brand": {
+    "name": "Stella Story",
+    "logo": "5A floppy-disk ghost (chosen 2026-12-20, Factory #1036)",
+    "website": "https://stellastory.ai",
+    "parentBrand": "TwoFeetUp"
+  },
+  "colors": {
+    "lavender": "#7462d4",
+    "lavenderStrong": "#5a4bb8",
+    "peachSoft": "#ffd9c2",
+    "peach": "#ffb08a",
+    "ink": "#2d2650",
+    "inkDeep": "#1c1836",
+    "surface": "#f7f6fb",
+    "white": "#ffffff"
+  },
+  "fonts": {
+    "dm-sans": {
+      "usage": "Primary UI and body text",
+      "files": [
+        "/fonts/dm-sans/DMSans-Regular.woff2",
+        "/fonts/dm-sans/DMSans-Medium.woff2",
+        "/fonts/dm-sans/DMSans-Bold.woff2",
+        "/fonts/dm-sans/DMSans-Variable.woff2",
+        "/fonts/dm-sans/OFL.txt"
+      ]
+    },
+    "fraunces": {
+      "usage": "Italic accent only",
+      "files": [
+        "/fonts/fraunces/Fraunces-Italic-Variable.woff2",
+        "/fonts/fraunces/Fraunces-SemiBoldItalic.woff2",
+        "/fonts/fraunces/OFL.txt"
+      ]
+    },
+    "baloo-2": {
+      "usage": "Logo wordmark only, never for running text",
+      "files": [
+        "/fonts/baloo-2/Baloo2-Bold.woff2",
+        "/fonts/baloo-2/OFL.txt"
+      ]
+    }
+  },
+  "logos": {
+    "lockup-horizontal-dark": {
+      "path": "/logos/svg/stellastory-lockup-horizontal-dark.svg",
+      "width": 1106,
+      "height": 228,
+      "usage": "Dark backgrounds (ink #2d2650 and darker)"
+    },
+    "lockup-horizontal-light": {
+      "path": "/logos/svg/stellastory-lockup-horizontal-light.svg",
+      "width": 1106,
+      "height": 228,
+      "usage": "Light backgrounds (white, ink-50, lavender-50)"
+    },
+    "lockup-stacked-dark": {
+      "path": "/logos/svg/stellastory-lockup-stacked-dark.svg",
+      "width": 870,
+      "height": 443,
+      "usage": "Dark backgrounds (ink #2d2650 and darker)"
+    },
+    "lockup-stacked-light": {
+      "path": "/logos/svg/stellastory-lockup-stacked-light.svg",
+      "width": 870,
+      "height": 443,
+      "usage": "Light backgrounds (white, ink-50, lavender-50)"
+    },
+    "mark-dark-16px": {
+      "path": "/logos/svg/stellastory-mark-dark-16px.svg",
+      "width": 16,
+      "height": 16,
+      "usage": "Dark backgrounds (ink #2d2650 and darker); pixel-hinted, render only at exactly 16x16 px",
+      "viewBox": "0 0 64 64"
+    },
+    "mark-dark-32px": {
+      "path": "/logos/svg/stellastory-mark-dark-32px.svg",
+      "width": 32,
+      "height": 32,
+      "usage": "Dark backgrounds (ink #2d2650 and darker); pixel-hinted, render only at exactly 32x32 px",
+      "viewBox": "0 0 64 64"
+    },
+    "mark-dark": {
+      "path": "/logos/svg/stellastory-mark-dark.svg",
+      "width": 64,
+      "height": 64,
+      "usage": "Dark backgrounds (ink #2d2650 and darker)"
+    },
+    "mark-light-16px": {
+      "path": "/logos/svg/stellastory-mark-light-16px.svg",
+      "width": 16,
+      "height": 16,
+      "usage": "Light backgrounds (white, ink-50, lavender-50); pixel-hinted, render only at exactly 16x16 px",
+      "viewBox": "0 0 64 64"
+    },
+    "mark-light-32px": {
+      "path": "/logos/svg/stellastory-mark-light-32px.svg",
+      "width": 32,
+      "height": 32,
+      "usage": "Light backgrounds (white, ink-50, lavender-50); pixel-hinted, render only at exactly 32x32 px",
+      "viewBox": "0 0 64 64"
+    },
+    "mark-light": {
+      "path": "/logos/svg/stellastory-mark-light.svg",
+      "width": 64,
+      "height": 64,
+      "usage": "Light backgrounds (white, ink-50, lavender-50)"
+    },
+    "mark-mono-ink": {
+      "path": "/logos/svg/stellastory-mark-mono-ink.svg",
+      "width": 64,
+      "height": 64,
+      "usage": "One-colour use only (single-colour print, system UIs)"
+    },
+    "mark-mono-lavender": {
+      "path": "/logos/svg/stellastory-mark-mono-lavender.svg",
+      "width": 64,
+      "height": 64,
+      "usage": "One-colour use only (single-colour print, system UIs)"
+    },
+    "mark-mono-white": {
+      "path": "/logos/svg/stellastory-mark-mono-white.svg",
+      "width": 64,
+      "height": 64,
+      "usage": "One-colour use only (single-colour print, system UIs)"
+    },
+    "wordmark-dark": {
+      "path": "/logos/svg/stellastory-wordmark-dark.svg",
+      "width": 5580,
+      "height": 1337,
+      "usage": "Dark backgrounds (ink #2d2650 and darker)"
+    },
+    "wordmark-light": {
+      "path": "/logos/svg/stellastory-wordmark-light.svg",
+      "width": 5580,
+      "height": 1337,
+      "usage": "Light backgrounds (white, ink-50, lavender-50)"
+    }
+  },
+  "transparentPng": {
+    "mark-light-transparent-512": {
+      "path": "/logos/png/stellastory-mark-light-transparent-512.png",
+      "width": 512,
+      "height": 512
+    },
+    "mark-light-transparent-1024": {
+      "path": "/logos/png/stellastory-mark-light-transparent-1024.png",
+      "width": 1024,
+      "height": 1024
+    },
+    "mark-dark-transparent-512": {
+      "path": "/logos/png/stellastory-mark-dark-transparent-512.png",
+      "width": 512,
+      "height": 512
+    },
+    "mark-dark-transparent-1024": {
+      "path": "/logos/png/stellastory-mark-dark-transparent-1024.png",
+      "width": 1024,
+      "height": 1024
+    },
+    "lockup-horizontal-light-transparent-1024w": {
+      "path": "/logos/png/stellastory-lockup-horizontal-light-transparent-1024w.png",
+      "width": 1024,
+      "height": 212
+    },
+    "lockup-horizontal-dark-transparent-1024w": {
+      "path": "/logos/png/stellastory-lockup-horizontal-dark-transparent-1024w.png",
+      "width": 1024,
+      "height": 212
+    },
+    "lockup-stacked-light-transparent-1024w": {
+      "path": "/logos/png/stellastory-lockup-stacked-light-transparent-1024w.png",
+      "width": 1024,
+      "height": 522
+    },
+    "lockup-stacked-dark-transparent-1024w": {
+      "path": "/logos/png/stellastory-lockup-stacked-dark-transparent-1024w.png",
+      "width": 1024,
+      "height": 522
+    },
+    "email-signature-light-600w": {
+      "path": "/logos/png/stellastory-email-signature-light-600w.png",
+      "width": 600,
+      "height": 124
+    },
+    "email-signature-dark-600w": {
+      "path": "/logos/png/stellastory-email-signature-dark-600w.png",
+      "width": 600,
+      "height": 124
+    }
+  },
+  "favicons": [
+    {
+      "path": "/logos/favicon/favicon.svg"
+    },
+    {
+      "path": "/logos/favicon/favicon.ico"
+    },
+    {
+      "path": "/logos/favicon/favicon-16x16.png",
+      "width": 16,
+      "height": 16
+    },
+    {
+      "path": "/logos/favicon/favicon-32x32.png",
+      "width": 32,
+      "height": 32
+    },
+    {
+      "path": "/logos/favicon/favicon-48x48.png",
+      "width": 48,
+      "height": 48
+    },
+    {
+      "path": "/logos/favicon/safari-pinned-tab.svg"
+    }
+  ],
+  "appIcons": [
+    {
+      "path": "/logos/app/apple-touch-icon.png",
+      "width": 180,
+      "height": 180
+    },
+    {
+      "path": "/logos/app/android-chrome-192x192.png",
+      "width": 192,
+      "height": 192
+    },
+    {
+      "path": "/logos/app/android-chrome-512x512.png",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "/logos/app/maskable-512x512.png",
+      "width": 512,
+      "height": 512
+    }
+  ],
+  "social": {
+    "og-image-light-1200x630": {
+      "path": "/social/stellastory-og-image-light-1200x630.png",
+      "width": 1200,
+      "height": 630
+    },
+    "og-image-dark-1200x630": {
+      "path": "/social/stellastory-og-image-dark-1200x630.png",
+      "width": 1200,
+      "height": 630
+    },
+    "avatar-round-light-512": {
+      "path": "/social/stellastory-avatar-round-light-512.png",
+      "width": 512,
+      "height": 512
+    },
+    "avatar-square-light-512": {
+      "path": "/social/stellastory-avatar-square-light-512.png",
+      "width": 512,
+      "height": 512
+    },
+    "avatar-round-dark-512": {
+      "path": "/social/stellastory-avatar-round-dark-512.png",
+      "width": 512,
+      "height": 512
+    },
+    "linkedin-banner-light-1584x396": {
+      "path": "/social/stellastory-linkedin-banner-light-1584x396.png",
+      "width": 1584,
+      "height": 396
+    }
+  },
+  "tokens": {
+    "css": "/tokens/stellastory-tokens.css",
+    "json": "/tokens/stellastory-tokens.json"
+  },
+  "docs": {
+    "design": "/design.md",
+    "note": "design.md is the binding brand guide (copy of BRAND.md in the kit); it references /examples/*.png",
+    "examples": [
+      {
+        "path": "/examples/clear-space.png",
+        "width": 520,
+        "height": 108
+      },
+      {
+        "path": "/examples/do-dark.png",
+        "width": 420,
+        "height": 87
+      },
+      {
+        "path": "/examples/do-light.png",
+        "width": 420,
+        "height": 87
+      },
+      {
+        "path": "/examples/do-mono.png",
+        "width": 420,
+        "height": 87
+      },
+      {
+        "path": "/examples/dont-busy.png",
+        "width": 420,
+        "height": 87
+      },
+      {
+        "path": "/examples/dont-effects.png",
+        "width": 420,
+        "height": 87
+      },
+      {
+        "path": "/examples/dont-low-contrast.png",
+        "width": 420,
+        "height": 87
+      },
+      {
+        "path": "/examples/dont-recolour.png",
+        "width": 420,
+        "height": 87
+      },
+      {
+        "path": "/examples/dont-rotate.png",
+        "width": 420,
+        "height": 87
+      },
+      {
+        "path": "/examples/dont-stretch.png",
+        "width": 185,
+        "height": 38
+      }
+    ]
+  },
+  "downloads": {
+    "zip": {
+      "path": "/downloads/stellastory-brandkit-2026-12-20.zip",
+      "description": "Complete Stella Story brand kit (all logo variants, platform icons, social, fonts, tokens)"
+    }
+  },
+  "deprecated": {
+    "note": "images/digital employees/AI agent Stella Story.png showed the old Stella illustration (woman with a book) until 2026-12-20; it now holds the 5A round avatar on the same path, so existing hotlinks show the new brand."
+  }
+}
