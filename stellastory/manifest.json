@@ -4,7 +4,7 @@
   "baseUrl": "https://twofeetup.github.io/Brand_Assets/stellastory",
   "brand": {
     "name": "Stella Story",
-    "logo": "5A floppy-disk ghost (chosen 2026-12-20, Factory #1036)",
+    "logo": "Stella Story floppy-disk ghost (chosen 2026-12-20, Factory #1036)",
     "website": "https://stellastory.ai",
     "parentBrand": "TwoFeetUp"
   },
@@ -340,6 +340,6 @@
     }
   },
   "deprecated": {
-    "note": "images/digital employees/AI agent Stella Story.png showed the old Stella illustration (woman with a book) until 2026-12-20; it now holds the 5A round avatar on the same path, so existing hotlinks show the new brand."
+    "note": "images/digital employees/AI agent Stella Story.png showed the old Stella illustration (woman with a book) until 2026-12-20; it now holds the Stella Story round avatar on the same path, so existing hotlinks show the new brand."
   }
 }

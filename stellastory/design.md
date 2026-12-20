@@ -4,7 +4,7 @@ Binding for every piece of UI, marketing and content for Stella Story: the app, 
 website, mails, decks, social posts and video. When something here conflicts with a
 local habit, this guide wins. Source of truth: this file and the tokens next to it
 (`stellastory-tokens.json`, `stellastory-tokens.css`). Logo chosen on 20 December 2026
-(variant 5A "Rechte diskette", ticket 1036).
+(ticket 1036).
 
 ## 1. The logo
 
@@ -229,7 +229,7 @@ All fonts are under the SIL Open Font License; the files and licences are in `fo
 
 Source: `animated/MASCOT-MOTION.md` (animation track, ticket 1036), summarised here.
 
-Use the 5A master in the matching light or dark version. Keep the chamfered corner, the
+Use the Stella Story logo master in the matching light or dark version. Keep the chamfered corner, the
 peach shutter and the three waves recognisable. Draw accessories in the same flat colours
 with round line ends. Let the eyes start a gesture and the floppy react after them.
 
