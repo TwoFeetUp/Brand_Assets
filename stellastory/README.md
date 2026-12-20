@@ -9,4 +9,4 @@ Product brand kit for Stella Story (product of TwoFeetUp Studio). Logo: the 5A f
 
 Palette: lavender `#7462d4` (UI accent `#5a4bb8`), peach `#ffd9c2` / `#ffb08a`, ink `#2d2650`. Fonts: DM Sans, Fraunces italic as accent, Baloo 2 only in the logo.
 
-Do not use the old Stella illustration (`images/digital employees/AI agent Stella Story.png`) as the Stella Story logo.
+The persona path `images/digital employees/AI agent Stella Story.png` now holds the 5A round avatar (2000x2000) instead of the old illustration, so existing links keep working. Never use the old illustration anywhere.

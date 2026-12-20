@@ -15,9 +15,11 @@ Nieuwste bovenaan.
 - Root-manifest: `products.stellastory`.
 
 **Consumer-impact**
-Puur additief, niets verwijderd of hernoemd. De oude illustratie
-`images/digital employees/AI agent Stella Story.png` blijft staan (persona-avatar met
-consumers, o.a. prototype-pitch-footers); gebruik hem niet meer als Stella Story-logo.
+Niets verwijderd of hernoemd. `images/digital employees/AI agent Stella Story.png` houdt
+pad, naam, formaat en afmeting (2000x2000 PNG), maar toont nu het 5A-beeldmerk als ronde
+avatar in plaats van de oude illustratie. Alle consumers (prototype-pitch-footers, View-pagina's,
+hotlinks) tonen daardoor vanzelf het nieuwe beeld. Na de merge kan de GitHub Pages-cache
+de oude versie nog even serveren.
 
 ## 2026-07-17 — Avatar-consistentie + archivering (PR #8)
 
