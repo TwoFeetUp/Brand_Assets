@@ -89,7 +89,7 @@ Gedetailleerde kleurenpalet met hex, rgb, hsl per kleur plus:
 ### Mappenstructuur
 - `logos/` — alle logo- en beeldmerkvariaties
 - `talktocrm/` — TalkToCRM product/sub-brand assets met eigen `manifest.json`
-- `stellastory/` — Stella Story product/sub-brand assets (5A-logo) met eigen `manifest.json`
+- `stellastory/` — Stella Story product/sub-brand assets (Stella Story-logo) met eigen `manifest.json`
 - `images/employees/` — profielfoto's TwoFeetUp-medewerkers (500x500px PNG, canonieke oranje-ring transparante stijl — zie `docs/avatar-processing.md`)
 - `images/employees/_archive/` — profielfoto's van vertrokken medewerkers/gasten (`status: "archived"`)
 - `images/digital employees/` — AI-agent avatars (let op: directory bevat spaties)
